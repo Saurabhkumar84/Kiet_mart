@@ -81,21 +81,12 @@ Please make sure you have config.env file setup in the backend directory. The Fo
 
 ---
 
-## Demo Video
+Live link
+https://kiet-mart.vercel.app
 
 
 
----
 
-## Authors
-This Project would not have been possible without the immense  help of following people.
-- [@Priyansu Vashisth](https://github.com/slayying-pri)
-- [@Omji Pathak](https://github.com/Omjipathak87)
-- [@Pranjal Mishra](https://github.com/Pranjalmishr1)
-- [@Mohd Wali](https://github.com/MdWAli1803)
-
-
----
 
 ## Roadmap
 
